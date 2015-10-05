@@ -20,3 +20,6 @@
 * レッスン
 * プロファイル
 * テスト
+
+# データベース定義
+[User](https://github.com/lehien/englishpro/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB)
