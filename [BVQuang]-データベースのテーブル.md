@@ -7,8 +7,8 @@
 |Eメール|email|varchar(255)|Not null||
 |パースワード|password|text|Not null||
 
-*これはUserテーブルの基本のカラムです。
-*ほかの情報も次のバージョンでカラムとして入れる予定があります。
+* これはUserテーブルの基本のカラムです。
+* ほかの情報も次のバージョンでカラムとして入れる予定があります。
 
 ##Word
 
@@ -43,3 +43,18 @@
 |:-----:|:-----|-----:|-----:|:-----:|
 |ID|id|int|Not null|PK|
 |レッソンID|lessonid|int|Not null||
+
+##UserLesson
+|:-----:|:-----|-----:|-----:|:-----:|
+|ID|id|int|Not null|PK|
+|ユーザーID|userid|int|Not null|PK|
+|レッソンID|lessonid|int|Not null|PK|
+|ステータス|status|int|Not null|PK|
+* ステータスは「勉強中」や「完成」などです
+
+##UserTest
+|:-----:|:-----|-----:|-----:|:-----:|
+|ID|id|int|Not null|PK|
+|ユーザーID|userid|int|Not null|PK|
+|テストID|lessonid|int|Not null|PK|
+|スコア|lessonid|int|Not null|PK|
