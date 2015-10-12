@@ -45,14 +45,19 @@
 |レッソンID|lessonid|int|Not null||
 
 ##UserLesson
+
+|カラム名 | 物理名 | 型 |　NULL | インデックス|
 |:-----:|:-----|-----:|-----:|:-----:|
 |ID|id|int|Not null|PK|
 |ユーザーID|userid|int|Not null|PK|
 |レッソンID|lessonid|int|Not null|PK|
 |ステータス|status|int|Not null|PK|
+
 * ステータスは「勉強中」や「完成」などです
 
 ##UserTest
+
+|カラム名 | 物理名 | 型 |　NULL | インデックス|
 |:-----:|:-----|-----:|-----:|:-----:|
 |ID|id|int|Not null|PK|
 |ユーザーID|userid|int|Not null|PK|
