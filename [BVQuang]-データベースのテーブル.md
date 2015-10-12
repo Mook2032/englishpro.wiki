@@ -49,9 +49,9 @@
 |カラム名 | 物理名 | 型 |　NULL | インデックス|
 |:-----:|:-----|-----:|-----:|:-----:|
 |ID|id|int|Not null|PK|
-|ユーザーID|userid|int|Not null|PK|
-|レッソンID|lessonid|int|Not null|PK|
-|ステータス|status|int|Not null|PK|
+|ユーザーID|userid|int|Not null||
+|レッソンID|lessonid|int|Not null||
+|ステータス|status|int|Not null||
 
 * ステータスは「勉強中」や「完成」などです
 
@@ -60,6 +60,6 @@
 |カラム名 | 物理名 | 型 |　NULL | インデックス|
 |:-----:|:-----|-----:|-----:|:-----:|
 |ID|id|int|Not null|PK|
-|ユーザーID|userid|int|Not null|PK|
-|テストID|testid|int|Not null|PK|
-|スコア|score|int|Not null|PK|
+|ユーザーID|userid|int|Not null||
+|テストID|testid|int|Not null||
+|スコア|score|int|Not null||
