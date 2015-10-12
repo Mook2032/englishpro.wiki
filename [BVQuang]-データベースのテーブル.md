@@ -61,5 +61,5 @@
 |:-----:|:-----|-----:|-----:|:-----:|
 |ID|id|int|Not null|PK|
 |ユーザーID|userid|int|Not null|PK|
-|テストID|lessonid|int|Not null|PK|
-|スコア|lessonid|int|Not null|PK|
+|テストID|testid|int|Not null|PK|
+|スコア|score|int|Not null|PK|
